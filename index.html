@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impulso Digital — Criação de Sites Profissionais e Google Maps</title>
+  <meta name="description" content="Criação de sites modernos, rápidos e otimizados para o Google Maps. Atendimento online para todo o Brasil. Peça sua prévia gratuita no WhatsApp." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Impulso Digital — Sites que colocam sua empresa no Google" />
+  <meta property="og:description" content="Design profissional, velocidade no celular e foco total em gerar contatos no WhatsApp. Atendimento online para todo o Brasil." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Schema.org SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Impulso Digital",
+    "description": "Criação de sites profissionais de alta conversão e otimização para Google Maps. Atendimento online para todo o Brasil.",
+    "telephone": "+55-44-99917-0425",
+    "email": "impulsodigital.work2026@gmail.com",
+    "areaServed": "BR",
+    "sameAs": [
+      "https://www.instagram.com/impulsodigital.work2026/"
+    ]
+  }
+  </script>
+
+  <style>
+    body {
+      background-color: #09090b;
+      color: #f4f4f5;
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    @keyframes pulse-soft {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.55); }
+      70% { box-shadow: 0 0 0 14px rgba(34, 197, 94, 0); }
+    }
+    .wpp-pulse {
+      animation: pulse-soft 2.4s infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-500/30 selection:text-blue-200">
+
+  <!-- MENU FIXO -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center shadow-lg shadow-blue-500/20">
+          <svg class="w-5 h-5 text-zinc-950" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <span class="font-display font-bold text-lg tracking-tight text-white">
+          Impulso <span class="text-blue-400">Digital</span>
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-400 font-medium">
+        <a href="#servicos" class="hover:text-white transition-colors">Serviços</a>
+        <a href="#portfolio" class="hover:text-white transition-colors">Projetos</a>
+        <a href="#como-funciona" class="hover:text-white transition-colors">Como Funciona</a>
+        <a href="#contato" class="hover:text-white transition-colors">Contato</a>
+      </nav>
+
+      <a href="https://wa.me/5544999170425?text=Ol%C3%A1!%20Quero%20pedir%20minha%20pr%C3%A9via%20gratuita%20de%20site%20com%20a%20Impulso%20Digital."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition-all duration-200 hover:-translate-y-0.5 shadow-lg shadow-blue-600/25">
+        <span>Prévia Gratuita</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden grid-bg">
+    <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[620px] h-[320px] bg-blue-600/15 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-6 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Texto -->
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-medium text-blue-400 mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Atendimento online para todo o Brasil
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.08]">
+            Transforme buscas no Google em <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">clientes no seu WhatsApp.</span>
+          </h1>
+
+          <p class="mt-6 text-lg text-zinc-400 leading-relaxed max-w-xl">
+            Criamos sites modernos, leves e integrados ao Google Maps para empresas que querem passar credibilidade imediata e parar de perder vendas para a concorrência.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a href="https://wa.me/5544999170425?text=Ol%C3%A1!%20Quero%20pedir%20minha%20pr%C3%A9via%20gratuita%20de%20site%20com%20a%20Impulso%20Digital."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold px-7 py-4 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 shadow-xl shadow-emerald-500/20">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.486 2 2 6.486 2 12c0 1.825.494 3.535 1.353 5.007L2 22l5.125-1.345A9.939 9.939 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2z"/>
+              </svg>
+              <span>Peça sua prévia gratuita no WhatsApp</span>
+            </a>
+
+            <a href="#portfolio"
+               class="inline-flex items-center justify-center gap-2 bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-200 font-semibold px-6 py-4 rounded-2xl transition-colors">
+              Ver modelos prontos
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-4 pt-8 border-t border-zinc-800/80 max-w-lg">
+            <div>
+              <p class="font-display text-xl font-bold text-white">100%</p>
+              <p class="text-xs text-zinc-400 mt-0.5">Focado em celular</p>
+            </div>
+            <div>
+              <p class="font-display text-xl font-bold text-white">Google</p>
+              <p class="text-xs text-zinc-400 mt-0.5">SEO Local &amp; Maps</p>
+            </div>
+            <div>
+              <p class="font-display text-xl font-bold text-white">Zero risco</p>
+              <p class="text-xs text-zinc-400 mt-0.5">Veja a prévia antes</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Tecnológico sem foto (Mockup Painel de Resultados) -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-zinc-900/90 border border-zinc-800 p-6 shadow-2xl">
+            <div class="flex items-center justify-between pb-4 border-b border-zinc-800">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-zinc-700"></span>
+                <span class="w-3 h-3 rounded-full bg-zinc-700"></span>
+                <span class="w-3 h-3 rounded-full bg-zinc-700"></span>
+              </div>
+              <span class="text-xs font-medium text-zinc-400 bg-zinc-950 px-3 py-1 rounded-full border border-zinc-800">
+                suaempresa.com.br
+              </span>
+            </div>
+
+            <div class="mt-5 space-y-4">
+              <!-- Card Google Maps -->
+              <div class="rounded-2xl bg-zinc-950 border border-zinc-800/90 p-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Google Pesquisa &amp; Maps</span>
+                  <span class="text-xs font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">Ativo</span>
+                </div>
+                <p class="mt-2 font-display font-bold text-white text-base">Sua Empresa em Destaque</p>
+                <div class="flex items-center gap-1 mt-1 text-amber-400 text-xs">
+                  ★★★★★ <span class="text-zinc-400 ml-1">Site oficial vinculado</span>
+                </div>
+                <div class="mt-3 flex gap-2">
+                  <span class="text-[11px] bg-blue-600/20 text-blue-300 border border-blue-500/30 px-2.5 py-1 rounded-lg font-medium">🌐 Acessar Site</span>
+                  <span class="text-[11px] bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-2.5 py-1 rounded-lg font-medium">💬 WhatsApp Direto</span>
+                </div>
+              </div>
+
+              <!-- Métricas visuais -->
+              <div class="grid grid-cols-2 gap-3">
+                <div class="rounded-2xl bg-zinc-950 border border-zinc-800/90 p-4">
+                  <p class="text-xs text-zinc-400">Carregamento</p>
+                  <p class="font-display text-2xl font-bold text-white mt-1">Ultra Rápido</p>
+                  <div class="w-full h-1.5 bg-zinc-800 rounded-full mt-2 overflow-hidden">
+                    <div class="w-[96%] h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"></div>
+                  </div>
+                </div>
+                <div class="rounded-2xl bg-zinc-950 border border-zinc-800/90 p-4">
+                  <p class="text-xs text-zinc-400">Conversão</p>
+                  <p class="font-display text-2xl font-bold text-emerald-400 mt-1">WhatsApp</p>
+                  <p class="text-[11px] text-zinc-400 mt-1.5">1 clique para orçamento</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS (BENTO GRID) -->
+  <section id="servicos" class="py-20 lg:py-28 border-t border-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-2xl">
+        <span class="text-xs font-semibold uppercase tracking-widest text-blue-400">O que entregamos</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-white">
+          Tudo o que seu negócio precisa para parecer grande na internet.
+        </h2>
+        <p class="mt-4 text-zinc-400">
+          Nada de sites lentos, confusos ou cheios de mensalidades escondidas. Construímos páginas diretas ao ponto para gerar clientes.
+        </p>
+      </div>
+
+      <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-3xl bg-zinc-900/60 border border-zinc-800/90 p-7 hover:border-zinc-700 transition-colors">
+          <div class="w-11 h-11 rounded-2xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Design Exclusivo</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Visual moderno pensado para o seu ramo de atuação, passando confiança já nos primeiros segundos.
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-zinc-900/60 border border-zinc-800/90 p-7 hover:border-zinc-700 transition-colors">
+          <div class="w-11 h-11 rounded-2xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Google Maps &amp; SEO</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Estruturamos seu site com SEO local e vinculamos ao seu Perfil da Empresa no Google para você ser encontrado.
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-zinc-900/60 border border-zinc-800/90 p-7 hover:border-zinc-700 transition-colors">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Botão de WhatsApp</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Seu cliente não precisa preencher formulários longos: com um toque ele já cai direto no seu atendimento.
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-zinc-900/60 border border-zinc-800/90 p-7 hover:border-zinc-700 transition-colors">
+          <div class="w-11 h-11 rounded-2xl bg-violet-500/10 border border-violet-500/20 flex items-center justify-center text-violet-400 mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">Perfeito no Celular</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Mais de 80% dos acessos vêm do smartphone. Seu site abre rápido e se adapta perfeitamente a qualquer tela.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFÓLIO (3 PROJETOS CONCEITUAIS EM MOCKUPS VISUAIS) -->
+  <section id="portfolio" class="py-20 lg:py-28 border-t border-zinc-900 bg-zinc-950/60">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <span class="text-xs font-semibold uppercase tracking-widest text-blue-400">Modelos &amp; Portfólio</span>
+          <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-white">
+            Cada nicho com a identidade certa.
+          </h2>
+          <p class="mt-4 text-zinc-400">
+            Veja exemplos conceituais de como adaptamos cores, estrutura e chamadas de venda para diferentes tipos de negócio.
+          </p>
+        </div>
+        <span class="text-xs text-zinc-500">*Projetos conceituais demonstrativos</span>
+      </div>
+
+      <div class="mt-14 grid lg:grid-cols-3 gap-8">
+
+        <!-- PROJETO 1: ODONTOLOGIA -->
+        <article class="rounded-3xl bg-zinc-900 border border-zinc-800 overflow-hidden flex flex-col hover:border-blue-500/40 transition-all duration-300 hover:-translate-y-1">
+          <!-- Mini Site Visual (Odonto Clean) -->
+          <div class="p-4 bg-zinc-950 border-b border-zinc-800">
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50 text-slate-900 shadow-lg">
+              <div class="px-3.5 py-2 bg-white border-b border-slate-200 flex items-center justify-between">
+                <span class="text-[11px] font-bold text-sky-700">✦ Clínica Coutinho</span>
+                <span class="text-[9px] bg-sky-600 text-white px-2 py-0.5 rounded-full font-semibold">Agendar</span>
+              </div>
+              <div class="p-4 bg-gradient-to-br from-sky-50 via-white to-blue-50">
+                <span class="text-[9px] font-semibold uppercase tracking-wider text-sky-600">Odontologia Estética</span>
+                <h4 class="font-display font-extrabold text-sm text-slate-900 mt-1 leading-snug">
+                  Seu sorriso tratado com tecnologia e acolhimento.
+                </h4>
+                <p class="text-[10px] text-slate-500 mt-1.5">Implantes, lentes de contato dental e clareamento com hora marcada.</p>
+                <div class="mt-3 flex items-center gap-2">
+                  <span class="text-[10px] bg-sky-600 text-white px-3 py-1.5 rounded-lg font-semibold">Avaliação no WhatsApp</span>
+                  <span class="text-[10px] text-amber-500 font-bold">★ 5,0</span>
+                </div>
+                <div class="mt-3 grid grid-cols-3 gap-1.5">
+                  <div class="bg-white border border-slate-200 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-slate-800">Implantes</p>
+                  </div>
+                  <div class="bg-white border border-slate-200 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-slate-800">Lentes</p>
+                  </div>
+                  <div class="bg-white border border-slate-200 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-slate-800">Ortodontia</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-semibold text-sky-400">Saúde &amp; Clínicas</span>
+              <h3 class="mt-1 font-display text-xl font-bold text-white">Dentista Coutinho</h3>
+              <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
+                Visual limpo em tons claros e azul-confiança, focado em agendamento rápido de consultas e destaque para avaliações.
+              </p>
+            </div>
+            <a href="https://wa.me/5544999170425?text=Ol%C3%A1!%20Gostei%20do%20modelo%20de%20Cl%C3%ADnica/Sa%C3%BAde%20e%20quero%20uma%20pr%C3%A9via%20para%20minha%20empresa."
+               target="_blank" rel="noopener noreferrer"
+               class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300">
+              Quero um site neste estilo →
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJETO 2: HAMBURGUERIA -->
+        <article class="rounded-3xl bg-zinc-900 border border-zinc-800 overflow-hidden flex flex-col hover:border-amber-500/40 transition-all duration-300 hover:-translate-y-1">
+          <!-- Mini Site Visual (Burger Dark) -->
+          <div class="p-4 bg-zinc-950 border-b border-zinc-800">
+            <div class="rounded-2xl overflow-hidden border border-zinc-800 bg-zinc-950 text-white shadow-lg">
+              <div class="px-3.5 py-2 bg-zinc-900 border-b border-zinc-800 flex items-center justify-between">
+                <span class="text-[11px] font-extrabold text-amber-400">🔥 BURGER &amp; BRASA</span>
+                <span class="text-[9px] bg-amber-500 text-zinc-950 px-2 py-0.5 rounded-full font-bold">Pedir Agora</span>
+              </div>
+              <div class="p-4 bg-gradient-to-br from-zinc-950 via-zinc-900 to-amber-950/40">
+                <span class="text-[9px] font-semibold uppercase tracking-wider text-amber-400">Artesanal na Brasa</span>
+                <h4 class="font-display font-extrabold text-sm text-white mt-1 leading-snug">
+                  Sabor defumado entregue quentinho na sua porta.
+                </h4>
+                <p class="text-[10px] text-zinc-400 mt-1.5">Blend angus 180g, pão brioche selado e combos exclusivos.</p>
+                <div class="mt-3 flex items-center gap-2">
+                  <span class="text-[10px] bg-amber-500 text-zinc-950 px-3 py-1.5 rounded-lg font-bold">Ver Cardápio &amp; Pedir</span>
+                  <span class="text-[10px] text-emerald-400 font-semibold">● Aberto hoje</span>
+                </div>
+                <div class="mt-3 grid grid-cols-3 gap-1.5">
+                  <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-amber-300">Smash</p>
+                  </div>
+                  <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-amber-300">Combos</p>
+                  </div>
+                  <div class="bg-zinc-900 border border-zinc-800 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-amber-300">Delivery</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-semibold text-amber-400">Gastronomia &amp; Delivery</span>
+              <h3 class="mt-1 font-display text-xl font-bold text-white">Burger &amp; Brasa</h3>
+              <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
+                Layout escuro sofisticado com cores quentes, cardápio destacado e atalho direto para pedidos no WhatsApp sem taxas.
+              </p>
+            </div>
+            <a href="https://wa.me/5544999170425?text=Ol%C3%A1!%20Gostei%20do%20modelo%20de%20Gastronomia/Delivery%20e%20quero%20uma%20pr%C3%A9via%20para%20minha%20empresa."
+               target="_blank" rel="noopener noreferrer"
+               class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300">
+              Quero um site neste estilo →
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJETO 3: AUTO MECÂNICA -->
+        <article class="rounded-3xl bg-zinc-900 border border-zinc-800 overflow-hidden flex flex-col hover:border-orange-500/40 transition-all duration-300 hover:-translate-y-1">
+          <!-- Mini Site Visual (Automotivo) -->
+          <div class="p-4 bg-zinc-950 border-b border-zinc-800">
+            <div class="rounded-2xl overflow-hidden border border-slate-700 bg-slate-900 text-white shadow-lg">
+              <div class="px-3.5 py-2 bg-slate-950 border-b border-slate-800 flex items-center justify-between">
+                <span class="text-[11px] font-extrabold text-white">⚙ AUTO MECÂNICA <span class="text-orange-400">SILVA</span></span>
+                <span class="text-[9px] bg-orange-500 text-white px-2 py-0.5 rounded-full font-bold">Orçamento</span>
+              </div>
+              <div class="p-4 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800">
+                <span class="text-[9px] font-semibold uppercase tracking-wider text-orange-400">Diagnóstico &amp; Revisão</span>
+                <h4 class="font-display font-extrabold text-sm text-white mt-1 leading-snug">
+                  Seu carro em mãos especialistas com garantia real.
+                </h4>
+                <p class="text-[10px] text-slate-300 mt-1.5">Injeção eletrônica, freios, suspensão e scanner computadorizado.</p>
+                <div class="mt-3 flex items-center gap-2">
+                  <span class="text-[10px] bg-orange-500 text-white px-3 py-1.5 rounded-lg font-bold">Chamar Mecânico</span>
+                  <span class="text-[10px] text-slate-300 font-medium">📍 Ver Rota</span>
+                </div>
+                <div class="mt-3 grid grid-cols-3 gap-1.5">
+                  <div class="bg-slate-950 border border-slate-800 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-slate-200">Revisão</p>
+                  </div>
+                  <div class="bg-slate-950 border border-slate-800 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-slate-200">Elétrica</p>
+                  </div>
+                  <div class="bg-slate-950 border border-slate-800 rounded-lg p-2 text-center">
+                    <p class="text-[9px] font-bold text-slate-200">Scanner</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-semibold text-orange-400">Serviços &amp; Automotivo</span>
+              <h3 class="mt-1 font-display text-xl font-bold text-white">Auto Mecânica Silva</h3>
+              <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
+                Estrutura robusta e objetiva para quem busca solução urgente no Google: lista de serviços, rota no Maps e orçamento rápido.
+              </p>
+            </div>
+            <a href="https://wa.me/5544999170425?text=Ol%C3%A1!%20Gostei%20do%20modelo%20de%20Servi%C3%A7os/Automotivo%20e%20quero%20uma%20pr%C3%A9via%20para%20minha%20empresa."
+               target="_blank" rel="noopener noreferrer"
+               class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-orange-400 hover:text-orange-300">
+              Quero um site neste estilo →
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona" class="py-20 lg:py-28 border-t border-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="text-xs font-semibold uppercase tracking-widest text-blue-400">Simples e sem burocracia</span>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-white">
+          Como colocamos sua empresa no ar em 3 passos
+        </h2>
+      </div>
+
+      <div class="mt-14 grid md:grid-cols-3 gap-6">
+        <div class="rounded-3xl bg-zinc-900/50 border border-zinc-800 p-8">
+          <span class="font-display text-3xl font-extrabold text-blue-500/80">01</span>
+          <h3 class="mt-4 font-display text-xl font-bold text-white">Você chama no WhatsApp</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Conta qual é o seu ramo e envia seu Instagram ou ficha do Google. Sem formulários complicados.
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-zinc-900/50 border border-zinc-800 p-8">
+          <span class="font-display text-3xl font-extrabold text-cyan-400/80">02</span>
+          <h3 class="mt-4 font-display text-xl font-bold text-white">Criamos sua prévia gratuita</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Você recebe um link real para abrir no seu celular e ver como o site da sua empresa fica antes de decidir.
+          </p>
+        </div>
+
+        <div class="rounded-3xl bg-zinc-900/50 border border-zinc-800 p-8">
+          <span class="font-display text-3xl font-extrabold text-emerald-400/80">03</span>
+          <h3 class="mt-4 font-display text-xl font-bold text-white">Publicação &amp; Google Maps</h3>
+          <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">
+            Aprovou a prévia? Fazemos os ajustes finais, colocamos no ar e vinculamos ao seu Google para atrair clientes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL & CONTATO -->
+  <section id="contato" class="py-20 lg:py-28 border-t border-zinc-900">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="relative rounded-3xl bg-gradient-to-br from-blue-600/20 via-zinc-900 to-zinc-900 border border-blue-500/30 p-8 sm:p-14 text-center overflow-hidden">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+          Quer ver como ficaria o site da sua empresa?
+        </h2>
+        <p class="mt-4 text-zinc-300 max-w-xl mx-auto">
+          Peça agora sua prévia gratuita sem compromisso. Atendimento online rápido para todo o Brasil.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+          <a href="https://wa.me/5544999170425?text=Ol%C3%A1!%20Quero%20pedir%20minha%20pr%C3%A9via%20gratuita%20de%20site%20com%20a%20Impulso%20Digital."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold px-8 py-4 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 shadow-xl shadow-emerald-500/20">
+            <span>Peça sua prévia gratuita no WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Canais de Contato -->
+        <div class="mt-10 pt-8 border-t border-zinc-800/80 flex flex-wrap justify-center gap-6 text-sm text-zinc-300">
+          <a href="https://wa.me/5544999170425" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">
+            📱 WhatsApp: (44) 99917-0425
+          </a>
+          <a href="https://www.instagram.com/impulsodigital.work2026/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">
+            📸 Instagram: @impulsodigital.work2026
+          </a>
+          <a href="mailto:impulsodigital.work2026@gmail.com" class="hover:text-cyan-400 transition-colors">
+            ✉️ impulsodigital.work2026@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="py-10 border-t border-zinc-900 text-center text-xs text-zinc-500">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 <strong class="text-zinc-300">Impulso Digital</strong>. Todos os direitos reservados.</p>
+      <p>Atendimento online para todo o Brasil</p>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5544999170425?text=Ol%C3%A1!%20Quero%20pedir%20minha%20pr%C3%A9via%20gratuita%20de%20site%20com%20a%20Impulso%20Digital."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Falar no WhatsApp com a Impulso Digital"
+     class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-zinc-950 flex items-center justify-center shadow-2xl wpp-pulse transition-transform hover:scale-105">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.486 2 2 6.486 2 12c0 1.825.494 3.535 1.353 5.007L2 22l5.125-1.345A9.939 9.939 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2z"/>
+    </svg>
+  </a>
+
+</body>
+</html>
